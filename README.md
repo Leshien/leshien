@@ -1,5 +1,7 @@
 # Michał Kowalczyk
 
+**Target roles:** Financial Systems Analysis · FP&A Transformation · BI / Data Analysis (remote). **Finance systems:** SAP, SAP BPC, Oracle Hyperion/HFM.
+
 FP&A analyst who builds the reporting behind the numbers: Power BI, SQL, Python, Excel.
 
 5 years in finance: FP&A at Inchcape (Northern Europe region), financial reporting and consolidation of 15 entities at Jaguar Land Rover, GL accounting and month-end close at Publicis Re:Sources, Genpact and Capgemini. Certified Financial Controller (SKwP). Lublin, Poland.
